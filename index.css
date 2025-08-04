@@ -31,4 +31,10 @@ h2 {
   padding-bottom: 5px;
 }
 
+/* Lists */
+ul {
+  list-style: square;
+  padding-left: 20px;
+}
+
 
