@@ -24,4 +24,11 @@ header {
   border-radius: 10px;
   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
 }
+/* Headings */
+h2 {
+  color: #4CAF50;
+  border-bottom: 2px solid #ddd;
+  padding-bottom: 5px;
+}
+
 
