@@ -37,4 +37,11 @@ ul {
   padding-left: 20px;
 }
 
-
+/* Footer */
+footer {
+  text-align: center;
+  margin-top: 40px;
+  padding: 20px;
+  background: #eee;
+  color: #555;
+}
